@@ -1,0 +1,39 @@
+.container {
+  padding: 20px;
+}
+
+.grid {
+  display: grid;
+  justify-content: center;
+  grid-template-columns: repeat(5, minmax(0, 225px));
+  gap: 50px;
+}
+
+@media (max-width: 1200px) {
+  .grid {
+    grid-template-columns: repeat(4, 220px);
+  }
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(3, 220px);
+  }
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: repeat(2, 220px);
+  }
+}
+
+@media (max-width: 450px) {
+  .grid {
+    grid-template-columns: repeat(1, 220px);
+  }
+}
+
+.loader {
+  text-align: center;
+  margin-top: 20px;
+}
